@@ -1,7 +1,7 @@
-# Demo de voces — LoRa para Chatterbox (español Latam)
+# Muestras de voces
 
-Página con muestras de audio generadas por los adaptadores LoRA entrenados sobre Chatterbox Multilingual, y una consola para probar la API.
+Página con muestras de audio de las cinco voces en producción: Mateo, Elettra y Peter en español; Eliza y Kaelen en inglés.
 
 Página: https://jeffersonquispe.github.io/demo-voces/
 
-El código del entrenamiento y de la API está en un repositorio privado aparte.
+Los audios son sintéticos, generados con el servicio publicado. Están en `audio/<voz>_<n>.wav`; las frases se definen en `index.html`.
